@@ -8,7 +8,7 @@ class Man:
         print("Initilized! 초기화 되었습니다!")
 
     def hello(self):
-        print("Hello " + self.name + "!")
+        print("Hello " + self.name + "!!!")
 
     def goodbye(self):
         print("Good-bye " + self.name + "!")
